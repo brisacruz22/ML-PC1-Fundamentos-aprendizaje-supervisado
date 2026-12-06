@@ -5,10 +5,10 @@
 - [x] 1.1 a)
 - [x] 1.1 b)
 - [x] 1.2 a)
-- [ ] 1.3 a)
-- [ ] 1.3 b)
-- [ ] 1.3 c)
-- [ ] 1.4 a)
-- [ ] 1.4 b)
+- [x] 1.3 a)
+- [x] 1.3 b)
+- [x] 1.3 c)
+- [x] 1.4 a)
+- [x] 1.4 b)
 
 Respuestas escritas: ver celdas Markdown del notebook.
